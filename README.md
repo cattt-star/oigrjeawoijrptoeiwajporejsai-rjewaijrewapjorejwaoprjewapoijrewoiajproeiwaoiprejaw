@@ -1,6 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.41.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.42.0)
 
 ## On a headset
 
@@ -16,6 +16,9 @@ Download the file, open it, and allow installing from your browser when the phon
 
 Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
 
-## New in 2.41.0
+## New in 2.42.0
 
-Nine more weapons for the war: an old wood-and-steel rifle, a silenced submachine gun, a belt-fed machine gun, a marksman's rifle, a .50, a six-shot grenade launcher, a pistol on everybody's hip, heavy machine guns on tripods, and a rocket launcher.
+- **Helicopters**, one behind each camp: a pilot and two door gunners. With nobody at the guns the pilot fires them, and there are rockets too. Squeeze your hand at a door to get in, hold B to get out. On a phone: BOARD and EXIT.
+- **A battlefield about four times as big**: a ruined village, a river with a blown-up bridge, woods, and a hill with a bunker on each side.
+
+Everybody needs this version to play together.
