@@ -1,8 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../releases/latest/download/GECKO.apk)
-
-What changed is on the [releases page](../../releases).
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.41.0)
 
 ## On a headset
 
@@ -17,3 +15,7 @@ Download the file, open it, and allow installing from your browser when the phon
 ## Updating
 
 Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
+
+## New in 2.41.0
+
+Nine more weapons for the war: an old wood-and-steel rifle, a silenced submachine gun, a belt-fed machine gun, a marksman's rifle, a .50, a six-shot grenade launcher, a pistol on everybody's hip, heavy machine guns on tripods, and a rocket launcher.
