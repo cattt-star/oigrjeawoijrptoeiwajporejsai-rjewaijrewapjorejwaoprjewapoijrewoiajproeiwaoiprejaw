@@ -1,6 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.43.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.44.0)
 
 ## On a headset
 
@@ -16,10 +16,11 @@ Download the file, open it, and allow installing from your browser when the phon
 
 Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
 
-## New in 2.43.0
+## New in 2.44.0
 
-- **A cutscene: how the war started.** It plays by itself the first time you go to the war through its portal. In a headset it's your whole view, filmed by a drone you ride on. About 1 minute 45.
-- **SKIP button** in the top right corner: press A in a headset, tap it on a phone.
-- **Watch it again** at its poster in the lobby.
+- **The cutscene works now.** It couldn't start in the last version, on phones or in a headset. It plays the next time you go through the war's portal.
+- **Many more bots** on both sides, fighting in the trenches, in the village and by the river.
+- **Helicopters get shot down.** Hit one enough and it loses its tail, spins out of control and falls. It explodes, kills everybody near it and leaves a crater with the burnt wreck in it.
+- **Parachutes.** Press B to jump out (JUMP OUT on a phone). Pull the red handle on your left shoulder, then steer with the two toggles by your ears. Pull both just before the ground for a soft landing.
 
 Everybody needs this version to play together.
