@@ -1,6 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.44.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.45.0)
 
 ## On a headset
 
@@ -16,11 +16,11 @@ Download the file, open it, and allow installing from your browser when the phon
 
 Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
 
-## New in 2.44.0
+## New in 2.45.0
 
-- **The cutscene works now.** It couldn't start in the last version, on phones or in a headset. It plays the next time you go through the war's portal.
-- **Many more bots** on both sides, fighting in the trenches, in the village and by the river.
-- **Helicopters get shot down.** Hit one enough and it loses its tail, spins out of control and falls. It explodes, kills everybody near it and leaves a crater with the burnt wreck in it.
-- **Parachutes.** Press B to jump out (JUMP OUT on a phone). Pull the red handle on your left shoulder, then steer with the two toggles by your ears. Pull both just before the ground for a soft landing.
+- **Realistic reloading.** Run dry and a new magazine isn't enough: pull the charging handle too. On the belt guns you open the cover, change the box, lay the belt in, shut the cover and pull the handle. A word over the gun tells you what's next. On a phone, RELOAD does all of it.
+- **Bots use the big guns.** Machine guns, howitzers, cannons, rockets, and mortars they set up themselves, a lot more on HARD. When you hear the whistle, move.
+- **The GecCam, for everybody.** It's on a tripod in the lobby, right where you load in. Grab it and take it anywhere, and let go to leave it in mid-air. It can follow you, film what you see, or turn round for a selfie, with sliders for the field of view and smoothness.
+- **Press REC** to save a video with sound, in Movies/GecCam on your headset or phone. Click your left stick to bring the camera back from anywhere.
 
 Everybody needs this version to play together.
