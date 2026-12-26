@@ -1,6 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.46.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.0)
 
 ## On a headset
 
@@ -15,6 +15,17 @@ Download the file, open it, and allow installing from your browser when the phon
 ## Updating
 
 Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
+
+## New in 2.47.0
+
+- **Real bullets.** They take time to get there and they drop. Aim ahead of somebody running, and a bit high a long way off. Bots have to as well.
+- **Guns have weight.** Pistols are quick, machine guns are slow, and one hand is a lot worse than two. Rest your gun on a wall, a window or a sandbag and it hardly moves.
+- **How many rounds left? Look.** Grab the magazine, pull it out, look through the slot in its side and push it back in.
+- **Where you're hit matters.** In an arm your aim shakes, in the body you're slower. Take a bandage from the red cross on your right side and hold it on the wound, yours or a teammate's. On a phone, press BANDAGE.
+- **Looks.** Shadows under everything, sun coming through the clouds, light and dust in the doorways, combat gloves and camo sleeves, mud that builds up the longer you live, brass that piles up, and handprints in the mud.
+- **Sound.** Shots echo inside buildings, are dull through walls, and far-off ones reach you late.
+
+Everybody needs this version to play together.
 
 ## New in 2.46.0
 
