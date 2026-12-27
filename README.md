@@ -2,6 +2,8 @@
 
 [**Get the newest version**](../../raw/main/GECKO.apk) (2.47.0)
 
+[**Just the war**](../../raw/main/GECKO-WAR.apk) (2.47.1): only the war, with the cutscene first. It's its own app, so it goes next to the full one and doesn't replace it. You can play together from either.
+
 ## On a headset
 
 1. Turn on developer mode for the headset in its phone app.
@@ -11,6 +13,10 @@
 ## On an Android phone
 
 Download the file, open it, and allow installing from your browser when the phone asks. When it starts, choose **MOBILE**.
+
+## If it closes itself
+
+It doesn't run on rooted or unlocked devices, or with root or cheat apps installed. It says so before it closes.
 
 ## Updating
 
