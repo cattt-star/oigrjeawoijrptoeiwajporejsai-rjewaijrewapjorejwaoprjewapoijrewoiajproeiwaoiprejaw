@@ -1,6 +1,8 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.3)
+
+**Have an older one? Delete it first, just this once.** 2.47.3 won't install over it. Your name, colours, GecBucks and level start again. After this, updates go over the top like before.
 
 [**Just the war**](../../raw/main/GECKO-WAR.apk) (2.47.1): only the war, with the cutscene first. It's its own app, so it goes next to the full one and doesn't replace it. You can play together from either.
 
@@ -20,7 +22,12 @@ It doesn't run on rooted or unlocked devices, or with root or cheat apps install
 
 ## Updating
 
-Install the new one over the old one. Don't uninstall first, or you lose what you've saved. Everybody playing together needs the same version.
+From 2.47.3 on: install the new one over the old one. Don't uninstall first, or you lose what you've saved. (Going from anything older to 2.47.3, you do have to delete it first.)
+
+## New in 2.47.3
+
+- **MUTE**, next to REPORT on the MacBook's PLAYERS page: you stop hearing that person.
+- Everything else is the same as 2.47.0.
 
 ## New in 2.47.0
 
