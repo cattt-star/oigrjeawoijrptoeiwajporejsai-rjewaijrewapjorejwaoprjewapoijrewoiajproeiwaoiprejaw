@@ -1,8 +1,8 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.48.0)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.48.1)
 
-**Have 2.47.3 or 2.47.4?** Install this straight over the top, and you keep everything.
+**Have 2.47.3 or newer?** Install this straight over the top, and you keep everything.
 
 **Have something older?** Delete it first, just this once: the new ones won't install over it. Your name, colours, GecBucks and level start again.
 
@@ -25,6 +25,12 @@ It doesn't run on rooted or unlocked devices, or with root or cheat apps install
 ## Updating
 
 From 2.47.3 on: install the new one over the old one. Don't uninstall first, or you lose what you've saved. (Going from anything older to 2.47.3, you do have to delete it first.)
+
+## New in 2.48.1
+
+- **No more text popping up in front of you.** The yellow messages are gone in every mode, and so are the red ones when you die, the reload tips over your gun, and the words in the helicopter.
+- In BE THE MONSTER and Weeping Angel there's one small line left: the time, and how many are alive. In urban exploring it's your bag.
+- If you can't get on a server, the MacBook's ONLINE page says why.
 
 ## New in 2.48.0
 
