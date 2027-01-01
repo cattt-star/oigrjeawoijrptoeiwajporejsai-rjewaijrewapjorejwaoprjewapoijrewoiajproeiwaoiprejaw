@@ -1,8 +1,8 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.4)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.48.0)
 
-**Have 2.47.3?** Install this straight over the top, and you keep everything.
+**Have 2.47.3 or 2.47.4?** Install this straight over the top, and you keep everything.
 
 **Have something older?** Delete it first, just this once: the new ones won't install over it. Your name, colours, GecBucks and level start again.
 
@@ -25,6 +25,30 @@ It doesn't run on rooted or unlocked devices, or with root or cheat apps install
 ## Updating
 
 From 2.47.3 on: install the new one over the old one. Don't uninstall first, or you lose what you've saved. (Going from anything older to 2.47.3, you do have to delete it first.)
+
+## New in 2.48.0
+
+**LAST STOP (the train map) has vents.**
+
+- 8 ways in: big ducts in the rooms, and covers up at the ceiling over the platforms, with a ladder next to them.
+- Hold GRIP on a cover and PULL until the screws pop. It comes off in your hand. Throw it to make a noise somewhere else, or throw it in the monster's face.
+- The ducts join the whole station up. Crawl slowly: metal's LOUD, and the monster hears you.
+- Monsters fit in there too. They're slower than you, and there's always another way out. From the inside, punch the cover off.
+- On a phone: VENT, CRAWL, KICK and GET OUT buttons.
+
+**The train.**
+
+- If you're the monster: grab somebody, and when the bells ring, hold them out over the track. You can hold on for as long as it takes.
+- If you're the one being held: SHAKE YOUR ARMS as hard as you can (on a phone: tap FIGHT).
+- In HUNT ME, it does it to you.
+
+**Being the monster, on every map.**
+
+- Grabs catch. Close your hand a bit early, swipe fast, or get them by the arm: it counts.
+- Monsters are only a little faster than you now, and heavy. Turn sharply and they swing wide.
+- When the last one dies, you get to see it before the round ends.
+
+You can play with people on 2.47, but they don't have the vents. Everybody on the train map should have this one.
 
 ## New in 2.47.4
 
