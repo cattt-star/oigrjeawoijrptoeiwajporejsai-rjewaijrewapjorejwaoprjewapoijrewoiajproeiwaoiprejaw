@@ -1,8 +1,10 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.3)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.47.4)
 
-**Have an older one? Delete it first, just this once.** 2.47.3 won't install over it. Your name, colours, GecBucks and level start again. After this, updates go over the top like before.
+**Have 2.47.3?** Install this straight over the top, and you keep everything.
+
+**Have something older?** Delete it first, just this once: the new ones won't install over it. Your name, colours, GecBucks and level start again.
 
 [**Just the war**](../../raw/main/GECKO-WAR.apk) (2.47.1): only the war, with the cutscene first. It's its own app, so it goes next to the full one and doesn't replace it. You can play together from either.
 
@@ -23,6 +25,14 @@ It doesn't run on rooted or unlocked devices, or with root or cheat apps install
 ## Updating
 
 From 2.47.3 on: install the new one over the old one. Don't uninstall first, or you lose what you've saved. (Going from anything older to 2.47.3, you do have to delete it first.)
+
+## New in 2.47.4
+
+- **New movement.** Your hands grip walls and ceilings now, not just floors. Climb a wall hand over hand, or jump off it. Turning while you run is quicker too.
+- Fall off the edge of a map and you're put back where you last stood.
+- The movement is based on open code by Another-Axiom (MIT licence, inside the app).
+
+You can play with people on 2.47.3.
 
 ## New in 2.47.3
 
