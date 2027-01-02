@@ -1,6 +1,6 @@
 # Downloads
 
-[**Get the newest version**](../../raw/main/GECKO.apk) (2.48.1)
+[**Get the newest version**](../../raw/main/GECKO.apk) (2.49.0)
 
 **Have 2.47.3 or newer?** Install this straight over the top, and you keep everything.
 
@@ -25,6 +25,20 @@ It doesn't run on rooted or unlocked devices, or with root or cheat apps install
 ## Updating
 
 From 2.47.3 on: install the new one over the old one. Don't uninstall first, or you lose what you've saved. (Going from anything older to 2.47.3, you do have to delete it first.)
+
+## New in 2.49.0
+
+**A new monster: BRUTATION.** A mutant the size of a car, with bone hammers for hands. He's in BE THE MONSTER, HUNT ME and the sandbox (his statue's on the back wall).
+
+- **Slam.** Lift a hand over your head and bring it down hard. Whoever's under it bursts. Use both hands and it's bigger. Or just swing at somebody.
+- **Pounce.** Pull the right trigger and he jumps to where you're looking. Land on them and they're in bits. You can do it every 5 seconds.
+- People close to the blow get hurt and thrown across the room.
+- He can't grab anybody: no fingers.
+- On a phone: SLAM and POUNCE buttons.
+
+**If he's after you:** he roars before he jumps, and his shadow grows where he'll land. Get out from under it. In HUNT ME you live through the first hit. Not the second.
+
+Everybody playing should have this one: in an older game you can't see him properly.
 
 ## New in 2.48.1
 
